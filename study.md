@@ -29,4 +29,63 @@ git --list
 ```  
 
 git init!
+
 <img src="image.png" width="300" height="200" alt="설명" />
+
+```bash
+git init
+```
+
+이제 git이 만들어졌습니다.  
+내가 작업중인 파일을 git stage에 올려볼까요
+```bash
+git add study.md
+git status
+```
+M -> Modified로 바뀝니다.  
+
+이제 커밋해볼까요
+```bash
+git commit -m "first commit"
+```
+---
+방금 이 위까지 커밋을 마쳤습니다.  
+브랜치로 가서 함 봐야겠죠?
+
+![alt text](image-1.png)
+
+대충 잘 들어온 거 같긴 합니다.
+
+time travel은 가능합니다. 이 명령어를 살펴보시죠
+
+```bash
+git checkout <commit id>
+```
+
+현실로 돌아올 시간입니다. 이렇게 하죠
+```bash
+git checkout master
+```
+
+싹 갈아엎어 봅시다. 이렇게 합니다
+```bash
+git reset --hard <commit id>
+```
+
+새로운 브랜치를 만들 수 있습니다.  
+```bash
+git branch <branch 이름>
+git checkout <branch 이름> #브랜치 간 이동
+```
+
+브랜치 삭제하는법
+```bash
+git checkout master
+git branch -D <branch 이름>
+```
+
+브랜치 만들자마자 checkout 하는법
+```bash
+git checkout -b <branch 이름>
+```
+
