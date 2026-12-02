@@ -10,9 +10,5 @@ yeaaaahhh
 oh my god it's terffifying  
 I forgor everything
 
-
-
-
-
 yeah I forgor everything
 help me!
