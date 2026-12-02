@@ -6,3 +6,10 @@ I also love _Web Class_
 I rather love **_Blockchain Class_**
 yeaaaahhh
 ### <font color="red"> Final Exam: December 11th, 2024</font>
+
+
+
+
+
+yeah I forgor everything
+help me!
