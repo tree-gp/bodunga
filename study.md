@@ -59,7 +59,7 @@ git commit -m "first commit"
 time travel은 가능합니다. 이 명령어를 살펴보시죠
 
 ```bash
-git checkout <commit id>
+git checkout <commit_id>
 ```
 
 현실로 돌아올 시간입니다. 이렇게 하죠
@@ -69,7 +69,7 @@ git checkout master
 
 싹 갈아엎어 봅시다. 이렇게 합니다
 ```bash
-git reset --hard <commit id>
+git reset --hard <commit_id>
 ```
 
 새로운 브랜치를 만들 수 있습니다.  
